@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /c/Users/volly/thought-thread-demo/src/app/threads)",
+      "Bash(mkdir -p /c/Users/volly/thought-thread-demo/src/app/insights)",
+      "Bash(mkdir -p /c/Users/volly/thought-thread-demo/src/app/profile)",
+      "Bash(mkdir -p /c/Users/volly/thought-thread-demo/src/app/components)",
+      "Bash(npm run:*)",
+      "Bash(xargs grep:*)",
+      "Bash(npm install:*)",
+      "Skill(claude-api)",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(npm --prefix /c/Users/volly/thought-thread-demo run dev)",
+      "Bash(taskkill:*)",
+      "Bash(cmd:*)",
+      "Bash(powershell:*)",
+      "Bash(pkill -f \"next dev\")",
+      "Bash(cmd.exe:*)",
+      "Bash(powershell.exe:*)",
+      "Bash(rm \"C:/Users/volly/thought-thread-demo/src/app/threads/[id]/page.js\")",
+      "Bash(rmdir \"C:/Users/volly/thought-thread-demo/src/app/threads/[id]\")",
+      "Bash(del:*)"
+    ]
+  }
+}

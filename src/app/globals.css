@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-warm-bg: #1a1614;
+  --color-warm-surface: #2a1f1a;
+  --color-cream: #f5f0eb;
+  --color-coral: #e8825a;
+  --color-muted: #8b7d75;
+  --color-card: rgba(255, 248, 240, 0.04);
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-inter);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  min-height: 100%;
+  background-color: #1a1614;
+  background-image: radial-gradient(ellipse at 50% 30%, #2a1f1a 0%, #1a1614 70%);
+  color: #f5f0eb;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Frosted glass card base */
+.glass {
+  background: rgba(255, 248, 240, 0.04);
+  border: 1px solid rgba(255, 248, 240, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Auto-expanding textarea */
+textarea.auto-expand {
+  resize: none;
+  overflow: hidden;
+  min-height: 48px;
+}
+
+/* Hide scrollbar but keep scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
